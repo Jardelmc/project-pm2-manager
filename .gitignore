@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.log
+.idea/
+.vscode/
+dist/
+build/
+package-lock.json
+
+project-pm2-manager-backend/.git
+project-pm2-manager-frontend/.git
+project-pm2-manager-backend/_.git
+project-pm2-manager-frontend/_.git

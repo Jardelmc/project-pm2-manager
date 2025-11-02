@@ -1,0 +1,43 @@
+{
+  "name": "project-pm2-manager-backend",
+  "version": "1.0.0",
+  "description": "Backend service for managing PM2 applications.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "init:admin": "node src/scripts/init-admin.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "jwt",
+    "pm2"
+  ],
+  "author": "Jardel Casteluber",
+  "license": "ISC",
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "archiver": "^7.0.1",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "cross-spawn": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "dotenv-parse-variables": "^2.0.0",
+    "express": "^4.19.2",
+    "fs-extra": "^11.3.2",
+    "glob": "^11.0.3",
+    "joi": "^17.13.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.5.3",
+    "multer": "^2.0.2",
+    "simple-git": "^3.28.0",
+    "winston": "^3.13.0",
+    "pm2": "^6.0.13",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.2"
+  }
+}

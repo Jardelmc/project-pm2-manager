@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+.idea/
+.vscode/
+dist/
+build/
+package-lock.json
+public

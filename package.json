@@ -1,0 +1,19 @@
+{
+  "name": "project-pm2-manager-monorepo",
+  "version": "1.0.0",
+  "description": "Root project for building and managing the PM2 Manager.",
+  "private": true,
+  "scripts": {
+    "setup": "node setup.js",
+    "build:frontend": "npm run build --prefix project-pm2-manager-frontend",
+    "move:dist": "node -e \"const fs = require('fs-extra'); fs.emptyDirSync('./project-pm2-manager-backend/src/public'); fs.moveSync('./project-pm2-manager-frontend/dist', './project-pm2-manager-backend/src/public', { overwrite: true }); console.log('Frontend build moved to backend/src/public');\"",
+    "build": "npm run build:frontend && npm run move:dist",
+    "start:backend": "npm start --prefix project-pm2-manager-backend",
+    "dev:backend": "npm run dev --prefix project-pm2-manager-backend",
+    "dev:frontend": "npm run dev --prefix project-pm2-manager-frontend",
+    "verify": "node project-pm2-manager-backend/verify-processes.js"
+  },
+  "author": "Jardel Casteluber",
+  "license": "ISC",
+  "devDependencies": {}
+}
